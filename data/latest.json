@@ -1,5 +1,5 @@
 {
-  "rilevazione_utc": "2026-11-30T03:21:28Z",
+  "rilevazione_utc": "2026-12-01T03:26:15Z",
   "criteri": {
     "andata": "lunedi', CTA->FCO, diretto, arrivo entro 08:30",
     "ritorno": "giovedi', FCO->CTA, diretto, partenza non prima di 20:40",
@@ -13,22 +13,6 @@
     "ryanair"
   ],
   "settimane": [
-    {
-      "settimana": "2026-W49 (30 nov-3 dic)",
-      "andata": {
-        "data": "2026-11-30",
-        "tratta": "CTA→FCO",
-        "migliore": null,
-        "validi": []
-      },
-      "ritorno": {
-        "data": "2026-12-03",
-        "tratta": "FCO→CTA",
-        "migliore": null,
-        "validi": []
-      },
-      "totale_eur": null
-    },
     {
       "settimana": "2026-W50 (7-10 dic)",
       "andata": {
@@ -279,6 +263,22 @@
       },
       "ritorno": {
         "data": "2027-03-25",
+        "tratta": "FCO→CTA",
+        "migliore": null,
+        "validi": []
+      },
+      "totale_eur": null
+    },
+    {
+      "settimana": "2027-W13 (29 mar-1 apr)",
+      "andata": {
+        "data": "2027-03-29",
+        "tratta": "CTA→FCO",
+        "migliore": null,
+        "validi": []
+      },
+      "ritorno": {
+        "data": "2027-04-01",
         "tratta": "FCO→CTA",
         "migliore": null,
         "validi": []
